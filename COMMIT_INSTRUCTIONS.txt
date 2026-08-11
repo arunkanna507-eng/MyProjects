@@ -1,0 +1,8 @@
+﻿Git is not available in this environment. To finish creating the Git repository and committing the file locally, run these commands in a terminal with Git installed:
+
+cd MyWork
+git init
+git add finance_dashboard.xlsx
+git commit -m "Add finance dashboard" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+
+Or on Windows PowerShell run the included commit-local.ps1 script.
